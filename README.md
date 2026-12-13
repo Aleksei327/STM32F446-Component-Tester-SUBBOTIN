@@ -6,7 +6,7 @@
 
 > **All rights reserved, published for viewing only.** See [NOTICE.md](NOTICE.md).
 
-A bench instrument for loose electronic components. It identifies a part and its pins, measures the main parameters, tests breakdown up to 50 V, shows how much capacitance a ceramic capacitor loses under DC voltage, and finds the saturation current of inductors up to 15 A. It works on its own with a small screen; a PC program draws the detailed graphs.
+A bench instrument for loose electronic components. It identifies a part and its pins, measures the main parameters, tests breakdown up to 50 V, shows how much capacitance a ceramic capacitor loses under DC voltage, measures the ESR of electrolytic capacitors with current pulses, and finds the saturation current of inductors up to 15 A. It works on its own with a small screen; a PC program draws the detailed graphs.
 
 > **Status (December 2026): design stage, no device has been built yet.** The circuit and the board are designed and pass the design rule checks. All figures here are calculated and have not been confirmed by measurement. There is no firmware yet.
 
@@ -18,7 +18,7 @@ A bench instrument for loose electronic components. It identifies a part and its
 |---|---|
 | **Main connector, 3 terminals** | Identification of transistors, diodes, thyristors and their pins; gain, thresholds, forward voltages; breakdown up to 50 V; resistors, large capacitors and inductors |
 | **Ceramic capacitors** | Capacitance under DC bias from 0 to 50 V and a recommended working voltage, even for an unmarked part |
-| **Electrolytic and tantalum capacitors** | Leakage at a chosen voltage over time |
+| **Electrolytic and tantalum capacitors** | Leakage at a chosen voltage over time; ESR of parts from about 10 µF, down to a few milliohms on large ones |
 | **Optocouplers** | Turn-on current, transfer ratio, output breakdown |
 | **Voltage regulators** | Fixed, adjustable and negative types, input up to 36 V at low current |
 | **LC meter** | Small capacitors from fractions of a pF and small inductors from a few nH |

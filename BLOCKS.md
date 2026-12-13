@@ -12,7 +12,7 @@ flowchart LR
   CH --> PROT["Protection and discharge"] --> MAIN["Main connector"]
   CTRL["Controller: control, measurement, calculation"] --> CH
   CTRL --> LC["LC meter"] --> LCC["LC connector"]
-  CTRL --> SAT["Inductor saturation"] --> PULSE["Pulse terminals"]
+  CTRL --> SAT["Inductor saturation and ESR"] --> PULSE["Pulse terminals"]
   CTRL --> UI["Screen and knob"]
   CTRL <--> PC["PC program"]
   CTRL -.-> ADD["Add-on board"]
@@ -57,6 +57,14 @@ The unknown part changes the frequency of an oscillator. The instrument compares
 The energy for the pulse is stored in capacitors beforehand, so the power adapter never has to deliver a high current. A switch connects the inductor to this reservoir and the current rises. The instrument records voltage and current at the same time, millions of samples per second.
 
 While the core is not saturated, the current rises evenly. When saturation begins, it rises faster, and the instrument calculates the inductance at every moment. The result is a curve of inductance versus current, with the currents at which it has dropped by 10, 20 and 30 %. The pulse is so short that the inductor hardly warms up. An independent cut-off ends it if the current goes too high.
+
+## ESR of electrolytic capacitors
+
+ESR is the internal resistance of a capacitor. It grows as the part ages, and in a switching power supply it makes the capacitor heat up and increases the ripple.
+
+The measurement uses the same pulse block as inductor saturation. The instrument sends short rectangular current pulses through the capacitor, much like a DC-DC converter does. At the start of a pulse the voltage across the part jumps at once, and this step gives the ESR. Then the voltage rises in a straight line while the capacitor charges. The instrument separates the step from the slope and averages a series of pulses.
+
+The voltage is sensed at the terminals through separate wires, so the resistance of the internal wiring is not added to the result. The test voltage is low by default and never exceeds the rated voltage set by the user. The part is discharged before and after the test. The method suits electrolytic, tantalum and polymer capacitors from about 10 µF.
 
 ## Power supply
 
