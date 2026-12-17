@@ -40,6 +40,8 @@ How each block works: [BLOCKS.md](BLOCKS.md).
 
 ![Board from above](images/top.png)
 
+![Board from below, the copper side with the SMD parts](images/view_bottom.png)
+
 The schematic, the parts list and the manufacturing files are not published.
 
 ## Copyright
